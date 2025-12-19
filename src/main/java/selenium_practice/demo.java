@@ -1,7 +1,5 @@
 package selenium_practice;
-
 import java.time.Duration;
-
 import org.openqa.selenium.chrome.ChromeDriver;
 public class demo {
 	 ChromeDriver driver;
