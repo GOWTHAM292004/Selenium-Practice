@@ -1,7 +1,7 @@
 package selenium_practice;
 import java.time.Duration;
 import org.openqa.selenium.chrome.ChromeDriver;
-public class demo {
+public class OpeningBrowser {
 	 ChromeDriver driver;
 	 public void launch() {
 		 driver=new ChromeDriver();
@@ -15,7 +15,7 @@ public class demo {
 		 driver.quit();
 	 }
 	public static void main (String args[]) {
-		demo d=new demo();
+		OpeningBrowser d=new OpeningBrowser();
 		d.launch();
 		d.maximize();
 		d.quit();
